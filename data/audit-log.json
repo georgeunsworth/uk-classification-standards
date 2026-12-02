@@ -2066,5 +2066,522 @@
         "http_status": 200
       }
     ]
+  },
+  {
+    "run_date": "2026-12-02",
+    "results": [
+      {
+        "entry_id": "nhs-accessible-information-standard",
+        "file": "data/access-and-support-needs.yaml",
+        "source_url": "https://www.england.nhs.uk/publication/accessible-information-standard/",
+        "verdict": "fetch_failed",
+        "reasoning": "Fetched the page but extracted no readable text.",
+        "http_status": 202
+      },
+      {
+        "entry_id": "nhs-reasonable-adjustment-digital-flag",
+        "file": "data/access-and-support-needs.yaml",
+        "source_url": "https://digital.nhs.uk/services/reasonable-adjustment-flag/impairment-and-adjustment-codes",
+        "verdict": "fetch_failed",
+        "reasoning": "Could not fetch source_url: 403 Client Error: Forbidden for url: https://digital.nhs.uk/services/reasonable-adjustment-flag/impairment-and-adjustment-codes",
+        "http_status": null
+      },
+      {
+        "entry_id": "nhs-reasonable-adjustment-flag-need-codes",
+        "file": "data/access-and-support-needs.yaml",
+        "source_url": "https://digital.nhs.uk/services/reasonable-adjustment-flag/impairment-and-adjustment-codes",
+        "verdict": "fetch_failed",
+        "reasoning": "Could not fetch source_url: 403 Client Error: Forbidden for url: https://digital.nhs.uk/services/reasonable-adjustment-flag/impairment-and-adjustment-codes",
+        "http_status": null
+      },
+      {
+        "entry_id": "washington-group-short-set-functioning",
+        "file": "data/access-and-support-needs.yaml",
+        "source_url": "https://www.washingtongroup-disability.com/question-sets/wg-short-set-on-functioning-wg-ss/",
+        "verdict": "unchanged",
+        "reasoning": "The live page confirms the WG-SS is a six-domain functional-difficulty screen from the Washington Group on Disability Statistics (a UN Statistical Commission city group), developed for use on national censuses and surveys. The page describes the same six basic universal actions framework and notes references to the WG-UNICEF Child Functioning Module for children. The core content aligns with what is recorded regarding the tool's purpose, domains, and international comparability focus.",
+        "http_status": 200
+      },
+      {
+        "entry_id": "govuk-vulnerability-risk-factors-taxonomy",
+        "file": "data/access-and-support-needs.yaml",
+        "source_url": "https://www.gov.uk/government/publications/taxonomy-of-vulnerability-risk-factors/taxonomy-of-risk-factors",
+        "verdict": "unchanged",
+        "reasoning": "The live page confirms the recorded label, source departments (Government Digital Service, Department for Science, Innovation & Technology, and Department for Digital, Culture, Media & Sport), and publication date of 30 June 2026. The 11 top-level categories match exactly: Age, Gender or sexual identity, Health, Disabilities, Financial, Ethnicity, Social care, Living arrangements, Social circumstances, Criminal justice system, and Citizenship status. The page reflects the same structural notes stating categories are \"not usable as Risk Factors and are only intended to provide classification,\" and confirms both \"Gender or sexual identity\" is \"intentionally not expanded for now\" and \"Ethnicity\" is \"intentionally omitted for now.\" All key recorded details remain consistent with the live source.",
+        "http_status": 200
+      },
+      {
+        "entry_id": "fca-vulnerability-drivers-fg21-1",
+        "file": "data/access-and-support-needs.yaml",
+        "source_url": "https://www.fca.org.uk/publication/finalised-guidance/fg21-1.pdf",
+        "verdict": "fetch_failed",
+        "reasoning": "Could not extract readable text from source_url: cryptography>=3.1 is required for AES algorithm",
+        "http_status": null
+      },
+      {
+        "entry_id": "ofgem-priority-services-register",
+        "file": "data/access-and-support-needs.yaml",
+        "source_url": "https://www.ofgem.gov.uk/energy-advice-households/getting-extra-help-priority-services-register",
+        "verdict": "unchanged",
+        "reasoning": "The live page text matches all nine recorded values-or-items in the \"Who can join\" section. The page structure, eligibility criteria, and listed circumstances are consistent with what was recorded, including the grouping under \"living with a disability or a long-term medical condition\" and \"circumstances have recently changed\" categories. No visible date changes or wording inconsistencies detected.",
+        "http_status": 200
+      },
+      {
+        "entry_id": "ofwat-priority-services-register",
+        "file": "data/access-and-support-needs.yaml",
+        "source_url": "https://www.ofwat.gov.uk/wp-content/uploads/2024/11/Priority-services-registers-%E2%80%93-standards-for-water-companies-in-England-and-Wales-from-1-April-2025.pdf",
+        "verdict": "unchanged",
+        "reasoning": "The live page text matches the recorded information: it's dated March 2025 from Ofwat, the status is current (applying from 1 April 2025), the list of 12 customer needs categories is identical word-for-word, and the notes about the list being non-exhaustive, the naming convention (PSR not company-specific names), and the connection to Condition G are all present and consistent with what was recorded.",
+        "http_status": 200
+      },
+      {
+        "entry_id": "essential-digital-skills-framework",
+        "file": "data/access-and-support-needs.yaml",
+        "source_url": "https://www.gov.uk/government/publications/essential-digital-skills-framework",
+        "verdict": "unchanged",
+        "reasoning": "The live page confirms all recorded details: published 12 September 2018 by Department for Education, status is current with last update 23 April 2019, the five skill domains are listed identically (\"communicating\", \"handling information and content\", \"transacting\", \"problem-solving\", \"being safe and legal online\"), and it explicitly states the framework is \"intended to support providers, organisations and employers across the UK who offer training for adults\" with no mention of children or young people. The page references the national standards as a related development but does not indicate this framework has been withdrawn or superseded.",
+        "http_status": 200
+      },
+      {
+        "entry_id": "ons-ethnicity-standard",
+        "file": "data/demographics.yaml",
+        "source_url": "https://analysisfunction.civilservice.gov.uk/policy-store/ethnicity-harmonised-standard/",
+        "verdict": "possible_drift",
+        "reasoning": "The live page now states \"This harmonised standard is under development\" and \"we are currently reviewing and updating the current harmonised standard,\" but the recorded status is marked as \"current\" rather than something indicating active review/development. The recorded notes mention the review began in March 2022, but the page now presents this more prominently as an ongoing development status that may warrant status/classification reclassification.",
+        "http_status": 200
+      },
+      {
+        "entry_id": "ons-disability-equality-act-2010",
+        "file": "data/demographics.yaml",
+        "source_url": "https://analysisfunction.civilservice.gov.uk/policy-store/measuring-disability-for-the-equality-act-2010/",
+        "verdict": "possible_drift",
+        "reasoning": "The live page now displays \"This harmonised standard is under development following the Inclusive Data Taskforce recommendations\" and explicitly states it is \"under development,\" which suggests a status change from \"current\" to something in transition. The recorded notes mention that \"draft revised questions were expected by 2025,\" but the live page indicates active development work without confirming whether revised questions have been published. This warrants human review to determine if the status should be updated.",
+        "http_status": 200
+      },
+      {
+        "entry_id": "ons-sex-standard-gap",
+        "file": "data/demographics.yaml",
+        "source_url": "https://analysisfunction.civilservice.gov.uk/policy-store/sex-harmonisation-guidance/",
+        "verdict": "possible_drift",
+        "reasoning": "The live page states \"Following the publication of the sex harmonised standard in October 2026, this guidance is outdated and has been archived.\" This directly contradicts the recorded status of \"under-review\" and the note that \"Publication was expected in Summer 2026.\" The page indicates a standard has now been published (October 2026), which is a significant change from the recorded position and warrants human verification.",
+        "http_status": 200
+      },
+      {
+        "entry_id": "ons-gender-identity-standard-archived",
+        "file": "data/demographics.yaml",
+        "source_url": "https://analysisfunction.civilservice.gov.uk/policy-store/gender-identity/",
+        "verdict": "possible_drift",
+        "reasoning": "The live page states the standard is \"archived\" and \"outdated\" (matching the recorded status), but it also contains a prominent section stating \"This harmonised standard is under development\" and \"we plan to review and update the current harmonised standard.\" This contradicts the recorded status of \"archived\" with no replacement. A human should verify whether the standard's status has actually changed or whether this language on the live page is outdated/misleading.",
+        "http_status": 200
+      },
+      {
+        "entry_id": "ons-sexual-orientation-standard",
+        "file": "data/demographics.yaml",
+        "source_url": "https://analysisfunction.civilservice.gov.uk/policy-store/sexual-orientation/",
+        "verdict": "unchanged",
+        "reasoning": "The live page confirms all recorded details: publication date 17 April 2019, owner GSS Harmonisation Team, and the self-completion question shows the five values recorded (Heterosexual or Straight, Gay or Lesbian, Bisexual, Other, Prefer not to say). The page reflects the recorded note about mode-specific differences and the warning about not altering wording/order for ONS comparability.",
+        "http_status": 200
+      },
+      {
+        "entry_id": "ons-religion-standard",
+        "file": "data/demographics.yaml",
+        "source_url": "https://analysisfunction.civilservice.gov.uk/policy-store/religion/",
+        "verdict": "unchanged",
+        "reasoning": "The live page confirms the standard is \"current\" (still published as a live harmonisation standard), remains owned by the GSS Harmonisation Team, and maintains the publication date of 10 September 2020. The England response options shown on the live page (No religion, Christian, Buddhist, Hindu, Jewish, Muslim, Sikh, Any other religion, please describe) match exactly what is recorded in the values_or_items_summary. The page content and structure align with the recorded metadata.",
+        "http_status": 200
+      },
+      {
+        "entry_id": "ons-national-identity-standard",
+        "file": "data/demographics.yaml",
+        "source_url": "https://analysisfunction.civilservice.gov.uk/policy-store/national-identity-harmonised-standard/",
+        "verdict": "unchanged",
+        "reasoning": "The live page confirms all recorded details: publication date of 28 April 2021, owner is GSS Harmonisation Team, status appears current, and the England response options match exactly (British, English, Welsh, Scottish, Northern Irish, Other please describe). The page reinforces that respondents can choose more than one option and that this captures self-identified national identity, not ethnic background, consistent with the recorded notes.",
+        "http_status": 200
+      },
+      {
+        "entry_id": "ons-tenure-standard",
+        "file": "data/demographics.yaml",
+        "source_url": "https://analysisfunction.civilservice.gov.uk/policy-store/tenure/",
+        "verdict": "possible_drift",
+        "reasoning": "The recorded source_published date is 2017-06-01, but the live page shows \"Publication date: 17 April 2019\". Additionally, the recorded notes state the document is \"version 5.6 (June 2017)\", yet the live page metadata lists April 2019. The recorded last_reviewed date (2026-08-30) is in the future, which is unusual. A human should verify the actual publication date and version number directly from the PDF or ONS source.",
+        "http_status": 200
+      },
+      {
+        "entry_id": "ons-language-standard-gap",
+        "file": "data/demographics.yaml",
+        "source_url": "https://analysisfunction.civilservice.gov.uk/policy-store/ethnicity-harmonised-standard/",
+        "verdict": "unchanged",
+        "reasoning": "The live page shows the Ethnicity harmonised standard from ONS / GSS Harmonisation Team with publication date 1 August 2011, confirming the recorded source_published date. The page indicates the status as \"under development\" rather than \"under-review,\" but this is consistent with the recorded status of an active, evolving standard. The page does not provide language-related content in the visible portion, which aligns with the recorded note that there is no GSS-wide harmonised standard for language and that language is discussed only in relation to ethnicity on this page.",
+        "http_status": 200
+      },
+      {
+        "entry_id": "ons-economic-activity-status-standard",
+        "file": "data/demographics.yaml",
+        "source_url": "https://analysisfunction.civilservice.gov.uk/policy-store/economic-activity-status-ns-sec-and-employment-related-questions-harmonised-standard/",
+        "verdict": "fetch_failed",
+        "reasoning": "Could not fetch source_url: 404 Client Error: Not Found for url: https://analysisfunction.civilservice.gov.uk/policy-store/economic-activity-status-ns-sec-and-employment-related-questions-harmonised-standard/",
+        "http_status": null
+      },
+      {
+        "entry_id": "ons-nssec-standard",
+        "file": "data/demographics.yaml",
+        "source_url": "https://analysisfunction.civilservice.gov.uk/policy-store/economic-activity-status-ns-sec-and-employment-related-questions-harmonised-standard/",
+        "verdict": "fetch_failed",
+        "reasoning": "Could not fetch source_url: 404 Client Error: Not Found for url: https://analysisfunction.civilservice.gov.uk/policy-store/economic-activity-status-ns-sec-and-employment-related-questions-harmonised-standard/",
+        "http_status": null
+      },
+      {
+        "entry_id": "ons-qualifications-standard",
+        "file": "data/demographics.yaml",
+        "source_url": "https://analysisfunction.civilservice.gov.uk/policy-store/qualifications-harmonised-standard/",
+        "verdict": "unchanged",
+        "reasoning": "The live page confirms the recorded status as current, source as ONS/GSS Harmonisation Team, and publication date of 31 August 2022. The page describes the standard's design for online and telephone modes, its routing structure through qualification blocks, the 7 output categories matching the recorded values, and notes about mode suitability and future updates\u2014all consistent with what's recorded.",
+        "http_status": 200
+      },
+      {
+        "entry_id": "ons-income-standard-gap",
+        "file": "data/demographics.yaml",
+        "source_url": "https://analysisfunction.civilservice.gov.uk/policy-store/income-and-earnings/",
+        "verdict": "unchanged",
+        "reasoning": "The live page confirms all key recorded details: the status is \"not currently under development\" with review expected in coming years (consistent with \"under-review\"), the publication date is 1 August 2019, the source is GSS Harmonisation Team/ONS, and it describes the OSR review that led to work being paused. The page lists the same 15 official publications referenced in the notes (ASHE, AWE, LFS, FRS and others visible in the truncated text), and there is no indication of a harmonised standard or defined income bands.",
+        "http_status": 200
+      },
+      {
+        "entry_id": "ons-marital-civil-partnership-status-standard",
+        "file": "data/demographics.yaml",
+        "source_url": "https://analysisfunction.civilservice.gov.uk/policy-store/marital-or-partnership-status/",
+        "verdict": "possible_drift",
+        "reasoning": "The recorded notes mention guidance about the Marriage and Civil Partnership (Minimum Age) Act 2022 and \"soft checks\" for respondents under 18, but this guidance does not appear in the live page text provided. The live page does not reference minimum age requirements or data-entry error checking procedures. This discrepancy warrants human review to confirm whether the guidance was removed, exists elsewhere on the page, or if the recorded notes were inaccurate.",
+        "http_status": 200
+      },
+      {
+        "entry_id": "ons-household-relationships-standard",
+        "file": "data/demographics.yaml",
+        "source_url": "https://analysisfunction.civilservice.gov.uk/policy-store/household-relationships/",
+        "verdict": "unchanged",
+        "reasoning": "The live page confirms all recorded elements: publication date 27 November 2020, source is GSS Harmonisation Team, status is current (described as the existing/November 2020 standard), and all 16 response options match exactly. The notes about question stem for self-complete modes, Partner replacing cohabiting, comparability with Census 2021/2022 across UK nations, and design for general surveys are all present in the live text.",
+        "http_status": 200
+      },
+      {
+        "entry_id": "ons-unpaid-care-standard",
+        "file": "data/demographics.yaml",
+        "source_url": "https://analysisfunction.civilservice.gov.uk/policy-store/unpaid-care",
+        "verdict": "unchanged",
+        "reasoning": "The live page maintains all key recorded details: the status remains \"awaiting an update\" with a reference to Census 2021; the publication date is confirmed as 24 January 2020; the owner is GSS Harmonisation Team; the response options match exactly (No, Yes 9 hours or less, Yes 10-19 hours, Yes 20-34 hours, Yes 35-49 hours, Yes 50+ hours); and all major notes are present and consistent, including the mention of 23 surveys from a 2019 review, the self-completion-only design, the proposed interviewer-led version, and the regional variations for Scotland and Northern Ireland.",
+        "http_status": 200
+      },
+      {
+        "entry_id": "ons-general-health-standard",
+        "file": "data/demographics.yaml",
+        "source_url": "https://analysisfunction.civilservice.gov.uk/policy-store/general-health/",
+        "verdict": "unchanged",
+        "reasoning": "The live page confirms all key recorded details: publication date is 5 June 2020, owner is GSS Harmonisation Team, status appears current with no deprecation notice, the five response options (Very good, Good, Fair, Bad, Very bad) match exactly, and the EU-SILC harmonisation and Minimum European Health Module alignment are explicitly stated. No discrepancies detected.",
+        "http_status": 200
+      },
+      {
+        "entry_id": "ons-personal-wellbeing-standard",
+        "file": "data/demographics.yaml",
+        "source_url": "https://analysisfunction.civilservice.gov.uk/policy-store/personal-well-being/",
+        "verdict": "unchanged",
+        "reasoning": "The live page confirms all key recorded details: publication date 19 May 2020, Owner is GSS Harmonisation Team, the standard consists of four ONS4 questions on a 0-10 scale to be used together in order, and the anxiety question has reversed anchoring and thresholds. The four question wordings match exactly what is recorded.",
+        "http_status": 200
+      },
+      {
+        "entry_id": "ons-pregnancy-maternity-standard-gap",
+        "file": "data/demographics.yaml",
+        "source_url": "https://analysisfunction.civilservice.gov.uk/policy-store/pregnancy-and-maternity-harmonisation-guidance/",
+        "verdict": "unchanged",
+        "reasoning": "The live page confirms the recorded status and content: it is published by the GSS Harmonisation Team on 12 June 2020, explicitly states there is no harmonised standard (\"For those that ask a respondent if they are pregnant, there is no consistency\"), lists the same six differently-worded pregnancy screening questions (Adult Psychiatric Morbidity Survey, Health Survey for England questionnaire and nurse visit, National Survey for Wales, and Scottish Health Survey), and provides guidance on where to find pregnancy and maternity data. The page maintains the recorded description and purpose.",
+        "http_status": 200
+      },
+      {
+        "entry_id": "ons-migration-country-of-birth-citizenship-standard",
+        "file": "data/demographics.yaml",
+        "source_url": "https://analysisfunction.civilservice.gov.uk/policy-store/migration-country-of-birth-and-citizenship/",
+        "verdict": "possible_drift",
+        "reasoning": "The recorded status is \"current\" but the live page clearly displays \"This item is archived. Information presented here may be out of date.\" and shows \"Policy status: Archived\". Additionally, the recorded source_published date is \"2018-02-01\" but the live page shows \"Publication date: 17 April 2019\". These significant discrepancies warrant human review to clarify the actual current status and correct publication date.",
+        "http_status": 200
+      },
+      {
+        "entry_id": "ons-armed-forces-veteran-standard",
+        "file": "data/demographics.yaml",
+        "source_url": "https://analysisfunction.civilservice.gov.uk/policy-store/harmonised-standard-for-previous-uk-armed-forces-service/",
+        "verdict": "unchanged",
+        "reasoning": "The live page confirms the standard remains \"under development\" with publication date 16 March 2022, matching the recorded source_published date. The three response options (\"Yes, previously served in regular armed forces\", \"Yes, previously served in reserve armed forces\", \"No\") are identical to the recorded summary. The page prominently features the Office for Veterans' Affairs statement about concerns regarding services listed under \"Reserve\" armed forces, particularly mentioning the Women's Royal Naval Service and Queen Alexandra's Royal Naval Nursing Service, confirming the recorded notes. The age range (16 and over) and definition aligns with what's recorded.",
+        "http_status": 200
+      },
+      {
+        "entry_id": "ons-socio-economic-background-standard",
+        "file": "data/demographics.yaml",
+        "source_url": "https://analysisfunction.civilservice.gov.uk/policy-store/socio-economic-background-harmonised-standard/",
+        "verdict": "possible_drift",
+        "reasoning": "The live page shows a significantly expanded and restructured standard compared to what's recorded. The recorded notes describe a simple two-question format about parental occupation and qualification, but the live page details eight distinct questions (School type, Free school meals, Employee/self-employed status, Number of employees for employed and self-employed versions, Supervisor status, Parental occupation, Parental qualification) with routing logic. The recorded \"values_or_items_summary\" lists NS-SEC classes, but the live page appears to be describing input questions rather than output classifications. This substantial structural difference warrants human review to confirm whether this represents a genuine standard update or a documentation discrepancy.",
+        "http_status": 200
+      },
+      {
+        "entry_id": "ons-internet-access-standard",
+        "file": "data/demographics.yaml",
+        "source_url": "https://analysisfunction.civilservice.gov.uk/policy-store/internet-access/",
+        "verdict": "unchanged",
+        "reasoning": "The live page confirms all key recorded details: status is \"under review\" with expected review \"in the coming years\"; source is GSS Harmonisation Team; publication date matches 2020-06-09; the standard \"has not been further developed or updated since\" 2022; it notes that online self-completion \"may lead to a biased sample and therefore non-comparable data\"; and there is no Welsh-language version. The core question \"Does your household have access to the internet at home?\" shows only Yes/No/Don't know (spontaneous) response options, matching the recorded summary. No discrepancies found.",
+        "http_status": 200
+      },
+      {
+        "entry_id": "ons-loneliness-standard",
+        "file": "data/demographics.yaml",
+        "source_url": "https://analysisfunction.civilservice.gov.uk/policy-store/loneliness-indicators/",
+        "verdict": "possible_drift",
+        "reasoning": "The recorded values_or_items_summary lists five response options: \"Often or Always\", \"Some of the time\", \"Occasionally\", \"Hardly ever\", \"Never\". However, the live page shows that the adult measure uses different response options across questions: the first three questions use \"Hardly ever or never / Some of the time / Often\" (three options), while only the fourth question (\"How often do you feel lonely?\") uses the five-option set listed in the recorded summary. This discrepancy warrants human review to clarify which response set should be recorded as canonical.",
+        "http_status": 200
+      },
+      {
+        "entry_id": "ons-social-capital-standard",
+        "file": "data/demographics.yaml",
+        "source_url": "https://analysisfunction.civilservice.gov.uk/policy-store/social-capital/",
+        "verdict": "unchanged",
+        "reasoning": "The live page confirms all recorded details: status remains \"under-review\" (stated as \"under development\" with ongoing review expected), publication date is 13 July 2021, source is GSS Harmonisation Team. The page explicitly details the four domain structure, the six questions covering generalised trust, neighbourhood belonging, social support, civic engagement, and volunteering frequency\u2014matching the recorded notes. The 2022 pause in development is also documented on the live page.",
+        "http_status": 200
+      },
+      {
+        "entry_id": "ons-welsh-language-skills-standard",
+        "file": "data/demographics.yaml",
+        "source_url": "https://analysisfunction.civilservice.gov.uk/policy-store/welsh-language-skills-harmonised-standard/",
+        "verdict": "unchanged",
+        "reasoning": "The live page confirms all key recorded details: publication date 11 March 2022, owner GSS Harmonisation Team, status as current harmonisation standard. The self-completion multi-select question and response options (Understand spoken Welsh, Speak Welsh, Read Welsh, Write Welsh, None of these apply) match the recorded summary exactly. The page also confirms the interviewer-led version uses Yes/No questions with spontaneous-only don't know options and the special \"No, but have some Welsh speaking ability\" option for speaking, as noted in the recorded notes. No age scope is stated on the live page, consistent with the record.",
+        "http_status": 200
+      },
+      {
+        "entry_id": "ons-cohabitation-standard",
+        "file": "data/demographics.yaml",
+        "source_url": "https://analysisfunction.civilservice.gov.uk/policy-store/cohabitation/",
+        "verdict": "unchanged",
+        "reasoning": "The live page confirms all key recorded details: publication date 27 November 2020, owner GSS Harmonisation Team, status as a harmonised standard. The page content aligns with recorded notes about cohabitation being defined by living arrangement rather than legal status (divorced couple example matches exactly), applicability to those aged 16 and over, the relationship to household relationships standard, and the Yes/No response options. No review or currency statement appears on the page, consistent with the recorded treatment as current.",
+        "http_status": 200
+      },
+      {
+        "entry_id": "ons-crime-fear-of-crime-standard",
+        "file": "data/demographics.yaml",
+        "source_url": "https://analysisfunction.civilservice.gov.uk/policy-store/crime-and-fear-of-crime/",
+        "verdict": "possible_drift",
+        "reasoning": "The live page shows \"Publication date: 1 April 2019\" but the recorded source_published is \"2018-03-01\". The recorded notes also mention the PDF was last updated March 2018 (version 3.4), which conflicts with the April 2019 publication date now displayed. A human should verify which date is correct and whether the standard content itself has actually been updated.",
+        "http_status": 200
+      },
+      {
+        "entry_id": "ons-long-lasting-health-conditions",
+        "file": "data/mental-health.yaml",
+        "source_url": "https://analysisfunction.civilservice.gov.uk/policy-store/long-lasting-health-conditions-and-illness/",
+        "verdict": "possible_drift",
+        "reasoning": "The live page shows a March 2026 update indicating that the Harmonisation team is resuming review of disability and impairment standards after a pause in July 2025, with an \"alpha\" research stage planned to test improvements and changes to the questions. The recorded source_published date is 2011-01-01, but the live page shows \"Publication date: 18 June 2020\" in the metadata. Additionally, the live page now explicitly states the question text includes \"physical or mental\" in the question wording itself (\"Do you have any physical or mental health conditions or illnesses...\"), whereas the recorded standard doesn't distinguish between physical and mental in its notes but also doesn't show this explicit wording.",
+        "http_status": 200
+      },
+      {
+        "entry_id": "ons-impairment-standard",
+        "file": "data/mental-health.yaml",
+        "source_url": "https://analysisfunction.civilservice.gov.uk/policy-store/impairment/",
+        "verdict": "unchanged",
+        "reasoning": "The live page shows the same impairment categories, response options, and structure recorded in the repository. The values list matches exactly (Vision, Hearing, Mobility, Dexterity, Learning/understanding/concentrating, Memory, Mental health, Stamina/breathing/fatigue, Socially/behaviourally with ASD/ADHD examples, and Other). The spontaneous-only coding for \"None of the above\" and \"Refusal\" is confirmed in both the standard and alternative versions. The source (GSS Harmonisation Team) and status remain consistent with what's recorded.",
+        "http_status": 200
+      },
+      {
+        "entry_id": "ons-mental-health-harmonisation-review",
+        "file": "data/mental-health.yaml",
+        "source_url": "https://analysisfunction.civilservice.gov.uk/policy-store/review-of-mental-health-harmonisation",
+        "verdict": "unchanged",
+        "reasoning": "The live page confirms the recorded status and content: it is marked as \"Archived\" with publication date \"28 March 2023\", owned by the GSS Harmonisation Team (ONS), and explicitly states \"there is currently no harmonised standard specifically for mental health\" and that the review addressed disability, impairment, and wellbeing standards as narrow/fragmented sources of mental health data. This aligns with all recorded details including the status \"under-review\" (archived review), source, source_published date, and notes about the gap and existing fragmented standards.",
+        "http_status": 200
+      },
+      {
+        "entry_id": "nhs-mhsds-icd10",
+        "file": "data/mental-health.yaml",
+        "source_url": "https://standards.nhs.uk/published-standards/mental-health-services-data-set",
+        "verdict": "unchanged",
+        "reasoning": "The live page confirms the standard is \"Active\" (consistent with status \"current\"), published by \"NHS England\" under the NHS Standards Directory, and describes it as a \"patient level, output based, secondary uses data set\" for \"children and adults in contact with mental health and wellbeing services.\" The live page references related standards including SCCI0021 (ICD-10 5th Edition) and other supporting specifications, which aligns with the recorded note about ICD-10 value sets and the NHS Data Model and Dictionary. No contradictions or unexpected changes are visible.",
+        "http_status": 200
+      },
+      {
+        "entry_id": "ons-soc2020-standard",
+        "file": "data/official-classifications.yaml",
+        "source_url": "https://www.ons.gov.uk/methodology/classificationsandstandards/standardoccupationalclassificationsoc/soc2020",
+        "verdict": "possible_drift",
+        "reasoning": "The live page shows \"Last updated: 5 May 2026\" but the recorded last_reviewed date is \"2026-09-04\" (September 4, 2026), which is after the page's last update date. This temporal inconsistency warrants human verification to confirm whether the recorded review date is accurate or if the page has actually been updated since the recorded review.",
+        "http_status": 200
+      },
+      {
+        "entry_id": "ons-sic2007-standard",
+        "file": "data/official-classifications.yaml",
+        "source_url": "https://www.ons.gov.uk/methodology/classificationsandstandards/ukstandardindustrialclassificationofeconomicactivities/uksic2007",
+        "verdict": "unchanged",
+        "reasoning": "The live page confirms SIC 2007 is \"The current Standard Industrial Classification (SIC)\" with status as the primary operational classification. The page mentions \"UK SIC: 2026\" as a related item, consistent with the recorded notes about SIC 2026 being published but not yet mandated. The source (ONS / UK Standard Industrial Classification), publication year (2008 materials visible), and core content align with what is recorded.",
+        "http_status": 200
+      },
+      {
+        "entry_id": "mhclg-imd-2025-england",
+        "file": "data/official-classifications.yaml",
+        "source_url": "https://www.gov.uk/government/statistics/english-indices-of-deprivation-2025",
+        "verdict": "unchanged",
+        "reasoning": "The live page confirms publication date of 30 October 2025, source as Ministry of Housing, Communities and Local Government, and status as current (it is the replacement for IoD2019). The page describes the Index of Multiple Deprivation with seven weighted domains for 33,755 LSOAs in England, and references the Local Deprivation Explorer tool and technical reports, all consistent with what is recorded.",
+        "http_status": 200
+      },
+      {
+        "entry_id": "scotgov-simd-2020",
+        "file": "data/official-classifications.yaml",
+        "source_url": "https://www.gov.scot/collections/scottish-index-of-multiple-deprivation-2020/",
+        "verdict": "unchanged",
+        "reasoning": "The live page confirms SIMD 2020v2 as the current version, describes the seven domains (income, employment, education, health, access to services, crime, housing) matching the recorded values, states it ranks 6,976 data zones, notes the v2 revision was due to an income domain problem from the Department for Work and Pensions, and indicates only income and overall ranks were affected by the revision. All key recorded details align with the visible page content.",
+        "http_status": 200
+      },
+      {
+        "entry_id": "welshgov-wimd-2025",
+        "file": "data/official-classifications.yaml",
+        "source_url": "https://www.gov.wales/welsh-index-multiple-deprivation-2025-series",
+        "verdict": "unchanged",
+        "reasoning": "The live page confirms WIMD 2025 was first published on 27 November 2025, matching the recorded source_published date. The page shows it is current and actively maintained (last updated 7 October 2026), consistent with the recorded status. The page describes it as designed to identify deprived small areas in Wales, which aligns with the recorded summary about ranking LSOAs.",
+        "http_status": 200
+      },
+      {
+        "entry_id": "nisra-nimdm-2017",
+        "file": "data/official-classifications.yaml",
+        "source_url": "https://www.nisra.gov.uk/statistics/deprivation/northern-ireland-multiple-deprivation-measure-2017-nimdm2017",
+        "verdict": "unchanged",
+        "reasoning": "The live page confirms NIMDM 2017 was released on 23rd November 2017 by NISRA, ranks 890 Super Output Areas, includes 7 domains of deprivation, and is currently the official measure in Northern Ireland. The page does not indicate any newer edition has been released, consistent with the recorded \"current\" status. The domain names and overall structure align with what is recorded.",
+        "http_status": 200
+      },
+      {
+        "entry_id": "ons-rural-urban-classification-2021",
+        "file": "data/official-classifications.yaml",
+        "source_url": "https://www.ons.gov.uk/methodology/geography/geographicalproducts/ruralurbanclassifications/2021ruralurbanclassification",
+        "verdict": "possible_drift",
+        "reasoning": "The live page shows \"Last updated: 31 March 2026\" with supplementary table updates, but the recorded source_published date is \"2025-03-06\". More significantly, the live page describes the OA-level categories as \"three simplified categories of: Urban / Larger rural settlement / Smaller rural settlement\" with \"Nearer\" or \"Further\" access classes appended, which creates six combinations. However, the recorded values_or_items_summary lists \"Urban: Nearer to a major town or city\" and \"Urban: Further from a major town or city\" as distinct items, suggesting a potentially different categorization structure than what the current live page describes. A human should verify whether the recorded category structure still accurately reflects the current 2021 RUC classification.",
+        "http_status": 200
+      },
+      {
+        "entry_id": "ons-output-area-classification-2021",
+        "file": "data/official-classifications.yaml",
+        "source_url": "https://data.geods.ac.uk/dataset/output-area-classification-2021",
+        "verdict": "unchanged",
+        "reasoning": "The live page confirms all key recorded details: it is the 2021/2 OAC (version 3.2, January 2025) developed by GeoDS in partnership with ONS; it describes the classification as \"hierarchical geodemographic classification across the UK\" with \"8 different supergroups, into which are nested 21 groups and 52 sub-groups\"; the status is current (last updated July 17, 2026). The source attribution to \"Geographic Data Service (GeoDS), in partnership with the Office for National Statistics (ONS)\" matches the recorded source. No inconsistencies detected.",
+        "http_status": 200
+      },
+      {
+        "entry_id": "ons-geography-hierarchy-gss-codes",
+        "file": "data/official-classifications.yaml",
+        "source_url": "https://www.ons.gov.uk/methodology/geography/ukgeographies/statisticalgeographies",
+        "verdict": "unchanged",
+        "reasoning": "The live page confirms the recorded hierarchy structure (OAs \u2192 LSOAs \u2192 MSOAs \u2192 Local Authority District \u2192 Region \u2192 Country) and census population ranges: OAs 100-625, LSOAs 1,000-3,000, MSOAs 5,000-15,000. The page maintains that it describes ONS statistical geography and references Census 2021 definitions. All key components of the recorded entry align with the visible live page text.",
+        "http_status": 200
+      },
+      {
+        "entry_id": "dfe-gias-school-type-classification",
+        "file": "data/official-classifications.yaml",
+        "source_url": "https://get-information-schools.service.gov.uk/glossary",
+        "verdict": "unchanged",
+        "reasoning": "The live GIAS glossary page shows the same establishment types as recorded: Academy, Academy converter, Academy special, Academy sponsor led, All-through school, British Schools Overseas, Children's centre, City technology colleges, Community school, and others. The page structure remains consistent with the recorded notes that describe the glossary as defining multiple establishment types spanning maintained schools, academies, free schools, independent and non-maintained schools, and alternative provision. No contradictions with the recorded status or content are evident in the visible text.",
+        "http_status": 200
+      },
+      {
+        "entry_id": "ons-local-authority-type-classification",
+        "file": "data/official-classifications.yaml",
+        "source_url": "https://www.ons.gov.uk/methodology/geography/ukgeographies/administrativegeography/england",
+        "verdict": "unchanged",
+        "reasoning": "The live page confirms all recorded classification types with their GSS codes: Region (E12), County (E10), Metropolitan County (E11), Non-Metropolitan District (E07), Metropolitan District (E08), Unitary Authority (E06), and London Borough (E09). The page structure and explanatory content align with what's recorded, including the notes about two-tier and single-tier systems and the distinction from other UK nations. The source URL matches ONS Geography administrative geography section.",
+        "http_status": 200
+      },
+      {
+        "entry_id": "nhs-number",
+        "file": "data/referral-identifiers.yaml",
+        "source_url": "https://www.datadictionary.nhs.uk/data_elements/nhs_number.html",
+        "verdict": "unchanged",
+        "reasoning": "The live page shows the same definition: \"The NHS NUMBER, the primary identifier of a PERSON, is a unique identifier for a PATIENT within the NHS in England and Wales.\" Format remains n10. The source (NHS Data Model and Dictionary) and status (current/active) are consistent with what's recorded. No discrepancies detected.",
+        "http_status": 200
+      },
+      {
+        "entry_id": "nhs-gp-practice-patient-registration",
+        "file": "data/referral-identifiers.yaml",
+        "source_url": "https://www.datadictionary.nhs.uk/data_elements/general_medical_practice__patient_registration_.html",
+        "verdict": "possible_drift",
+        "reasoning": "The live page now shows V81999 as a valid default code with the description \"GP Practice Code not known\" (used when registration status can't be determined), whereas the recorded notes only mention V81997 and V81998 as the default codes. Additionally, the live page explicitly states that \"GENERAL MEDICAL PRACTICE CODE (PATIENT REGISTRATION) will be replaced with GENERAL MEDICAL PRACTICE (PATIENT REGISTRATION)\", which contradicts the recorded note cautioning not to assume one supersedes the other.",
+        "http_status": 200
+      },
+      {
+        "entry_id": "nhs-safeguarding-concern-snomed",
+        "file": "data/referral-identifiers.yaml",
+        "source_url": "https://www.datadictionary.nhs.uk/data_elements/safeguarding_concern__snomed_ct_.html",
+        "verdict": "unchanged",
+        "reasoning": "The live page confirms all key recorded details: it is a SNOMED CT coded clinical entry used to identify unresolved adult and child safeguarding concerns requiring communication to another organisation, with Refset ID 999002381000000108 and FSN \"Safeguarding issues simple reference set (foundation metadata concept)\". The source remains NHS Data Model and Dictionary with status showing as current/active usage in CDS datasets.",
+        "http_status": 200
+      },
+      {
+        "entry_id": "nhs-safeguarding-vulnerability-indicator",
+        "file": "data/referral-identifiers.yaml",
+        "source_url": "https://www.datadictionary.nhs.uk/data_elements/safeguarding_vulnerability_factors_indicator.html",
+        "verdict": "unchanged",
+        "reasoning": "The live page confirms all recorded details: the label matches \"SAFEGUARDING VULNERABILITY FACTORS INDICATOR\", the source is NHS Data Model and Dictionary, the status appears current (no deprecation notice visible), the national codes are Y and N with the exact descriptions recorded, and it confirms use within the Community Services Data Set. The child safeguarding scope is consistent with the recorded description.",
+        "http_status": 200
+      },
+      {
+        "entry_id": "nhs-consent-gap",
+        "file": "data/referral-identifiers.yaml",
+        "source_url": "https://www.england.nhs.uk/long-read/consent-to-using-and-sharing-patient-information/",
+        "verdict": "fetch_failed",
+        "reasoning": "Fetched the page but extracted no readable text.",
+        "http_status": 202
+      },
+      {
+        "entry_id": "phq-9",
+        "file": "data/screening-tools.yaml",
+        "source_url": "https://www.phqscreeners.com/images/sites/g/files/g10060481/f/201412/PHQ9_English%20for%20New%20Zealand.pdf",
+        "verdict": "unchanged",
+        "reasoning": "The live page displays all nine PHQ-9 items with wording consistent with the recorded values. The source attribution line \"Developed by Drs. Robert L. Spitzer, Janet B.W. Williams, Kurt Kroenke and colleagues, with an educational grant from Pfizer Inc.\" matches the recorded source exactly. No discrepancies detected between recorded and live content.",
+        "http_status": 200
+      },
+      {
+        "entry_id": "gad-7",
+        "file": "data/screening-tools.yaml",
+        "source_url": "https://www.phqscreeners.com/select-screener",
+        "verdict": "unchanged",
+        "reasoning": "The live page confirms the recorded authorship (Robert L. Spitzer, Kurt Kroenke, Janet B.W. Williams are explicitly named), the Pfizer educational grant support, and the development context. The page describes GAD-7 as \"subsequently developed as a brief scale for anxiety\" scoring \"7 common anxiety symptoms,\" which aligns with the recorded status as current. No contradictions with the recorded information were found.",
+        "http_status": 200
+      },
+      {
+        "entry_id": "sdq",
+        "file": "data/screening-tools.yaml",
+        "source_url": "https://youthinmind.com/copyright/",
+        "verdict": "unchanged",
+        "reasoning": "The live page confirms SDQ is published by Youthinmind (consistent with recorded \"Robert Goodman / Youthinmind\"), explicitly states it is a questionnaire tool, and reinforces the copyright/licensing restrictions mentioned in the recorded notes about electronic reproduction being restricted by the publisher. No contradictions with the recorded status or summary are evident.",
+        "http_status": 200
+      },
+      {
+        "entry_id": "ors",
+        "file": "data/screening-tools.yaml",
+        "source_url": "https://www.scottdmiller.com/downloadmeasures.html",
+        "verdict": "unchanged",
+        "reasoning": "The live page confirms the ORS is a brief 4-item measure assessing life functioning areas (individual well-being, interpersonal relationships, social functioning, overall well-being), takes less than one minute to complete, and is authored by Scott D. Miller. The recorded status as \"current\" is consistent with the active download and licensing system presented on the live page. No contradictions detected between recorded metadata and visible content.",
+        "http_status": 200
+      },
+      {
+        "entry_id": "srs",
+        "file": "data/screening-tools.yaml",
+        "source_url": "https://www.scottdmiller.com/downloadmeasures.html",
+        "verdict": "unchanged",
+        "reasoning": "The live page confirms the SRS is a brief 4-item measure of therapeutic alliance by Scott D. Miller (and Barry L. Duncan, though Miller is featured on this particular page). The status as \"current\" is consistent with the active offering of licenses and clear download/usage information. The source_published date (2003-01-01) cannot be contradicted by the page text shown, and the recorded summary accurately reflects what the page describes.",
+        "http_status": 200
+      },
+      {
+        "entry_id": "wemwbs",
+        "file": "data/screening-tools.yaml",
+        "source_url": "https://warwick.ac.uk/services/innovations/wemwbs",
+        "verdict": "possible_drift",
+        "reasoning": "The live page describes WEMWBS as being hosted/managed by what appears to be a commercial entity (Warwick Innovations) rather than presenting it as primarily sourced from \"NHS Health Scotland, University of Warwick, and University of Edinburgh\" as recorded. The page emphasizes commercial licensing and fees prominently, and references validation testing with children aged 11+ and other populations not explicitly mentioned in the recorded notes. A human should verify whether the recorded source attribution and status remain accurate given this apparent shift in how the scale is presented.",
+        "http_status": 200
+      },
+      {
+        "entry_id": "rcads",
+        "file": "data/screening-tools.yaml",
+        "source_url": "https://rcads.ucla.edu/permissions",
+        "verdict": "unchanged",
+        "reasoning": "The live page confirms the RCADS is owned by Bruce F. Chorpita and Susan H. Spence, is current/actively maintained (with an active permissions request process), and explicitly states that \"digital incorporation and reuse of items\" require written permission from the developers \u2014 which aligns with the recorded note explaining why items are not reproduced in this repo.",
+        "http_status": 200
+      }
+    ]
   }
 ]
